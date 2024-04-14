@@ -1,0 +1,199 @@
+Para encontrar a posição final de um braço robótico no eixo x e y com três servos, você pode utilizar trigonometria. Vou apresentar uma abordagem simplificada para o cálculo da posição final em um plano bidimensional (x, y).
+
+Suponha que os três servos tenham comprimentos 
+�
+1
+L 
+1
+​
+ , 
+�
+2
+L 
+2
+​
+  e 
+�
+3
+L 
+3
+​
+ , e que os ângulos entre eles e o eixo x sejam 
+�
+1
+θ 
+1
+​
+ , 
+�
+2
+θ 
+2
+​
+  e 
+�
+3
+θ 
+3
+​
+ , respectivamente.
+
+A posição final (x, y) pode ser calculada da seguinte forma:
+
+�
+=
+�
+1
+⋅
+cos
+⁡
+(
+�
+1
+)
++
+�
+2
+⋅
+cos
+⁡
+(
+�
+1
++
+�
+2
+)
++
+�
+3
+⋅
+cos
+⁡
+(
+�
+1
++
+�
+2
++
+�
+3
+)
+x=L 
+1
+​
+ ⋅cos(θ 
+1
+​
+ )+L 
+2
+​
+ ⋅cos(θ 
+1
+​
+ +θ 
+2
+​
+ )+L 
+3
+​
+ ⋅cos(θ 
+1
+​
+ +θ 
+2
+​
+ +θ 
+3
+​
+ )
+�
+=
+�
+1
+⋅
+sin
+⁡
+(
+�
+1
+)
++
+�
+2
+⋅
+sin
+⁡
+(
+�
+1
++
+�
+2
+)
++
+�
+3
+⋅
+sin
+⁡
+(
+�
+1
++
+�
+2
++
+�
+3
+)
+y=L 
+1
+​
+ ⋅sin(θ 
+1
+​
+ )+L 
+2
+​
+ ⋅sin(θ 
+1
+​
+ +θ 
+2
+​
+ )+L 
+3
+​
+ ⋅sin(θ 
+1
+​
+ +θ 
+2
+​
+ +θ 
+3
+​
+ )
+Essas fórmulas são baseadas na decomposição vetorial das posições dos servos em relação ao eixo x e y. Ao somar essas contribuições, você obtém as coordenadas finais do braço robótico.
+
+Lembre-se de que os ângulos 
+�
+1
+θ 
+1
+​
+ , 
+�
+2
+θ 
+2
+​
+  e 
+�
+3
+θ 
+3
+​
+  devem estar em radianos para usar as funções trigonométricas do cosseno e do seno. Além disso, dependendo da configuração específica do braço robótico, você pode precisar ajustar as fórmulas para levar em consideração a orientação e o ponto de origem dos servos.
