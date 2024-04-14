@@ -1,5 +1,7 @@
 <h2>Calculando a Posição de um Braço Robótico Usando Trigonometria</h2>
 <p>Neste documento, vamos explorar como calcular a posição de um braço robótico em um plano bidimensional (x, y) usando trigonometria. Vamos apresentar uma abordagem didática com um exemplo prático.</p>
+![image](https://github.com/marcelomaurin/bracorobotico/assets/26309210/9c32ce63-bf5b-44ed-85e3-eedfbc412594)
+
 
 <h3>Conceitos Envolvidos</h3>
 <p>Antes de prosseguirmos com o exemplo prático, vamos revisar alguns conceitos importantes:</p>
