@@ -29,26 +29,28 @@
 <p>\( y = L_1 \cdot \sin(\theta_1) + L_2 \cdot \sin(\theta_1 + \theta_2) + L_3 \cdot \sin(\theta_1 + \theta_2 + \theta_3) \)</p>
 <p>Podemos calcular as componentes x e y da seguinte forma:</p>
 
+<p>Para \( x \):</p>
 \[
 \begin{align*}
 x &= 10 \cdot \cos\left(\frac{\pi}{6}\right) + 7 \cdot \cos\left(\frac{\pi}{6} + \frac{\pi}{4}\right) + 5 \cdot \cos\left(\frac{\pi}{6} + \frac{\pi}{4} + \frac{\pi}{3}\right) \\
-&\approx 10 \cdot 0.866 + 7 \cdot 0.5 + 5 \cdot (-0.5) \\
-&\approx 8.66 + 3.5 - 2.5 \\
-&\approx 9.66 \text{ unidades}
+&\approx 10 \cdot 0.866 + 7 \cdot 0.707 + 5 \cdot 0.5 \\
+&\approx 8.66 + 4.949 + 2.5 \\
+&\approx 16.109 \text{ unidades}
 \end{align*}
 \]
 
+<p>Para \( y \):</p>
 \[
 \begin{align*}
 y &= 10 \cdot \sin\left(\frac{\pi}{6}\right) + 7 \cdot \sin\left(\frac{\pi}{6} + \frac{\pi}{4}\right) + 5 \cdot \sin\left(\frac{\pi}{6} + \frac{\pi}{4} + \frac{\pi}{3}\right) \\
-&\approx 10 \cdot 0.5 + 7 \cdot 0.866 + 5 \cdot 1.5 \\
-&\approx 5 + 6.062 + 7.5 \\
-&\approx 18.562 \text{ unidades}
+&\approx 10 \cdot 0.5 + 7 \cdot 0.707 + 5 \cdot 1.366 \\
+&\approx 5 + 4.949 + 6.83 \\
+&\approx 16.779 \text{ unidades}
 \end{align*}
 \]
 
 <h3>Resultado</h3>
-<p>Portanto, a posição final do braço robótico é aproximadamente \( (9.66, 18.562) \) unidades.</p>
+<p>Portanto, a posição final do braço robótico é aproximadamente \( (16.109, 16.779) \) unidades.</p>
 
 <h3>Conclusão</h3>
 <p>Neste documento, exploramos como calcular a posição de um braço robótico em um plano bidimensional usando trigonometria. Compreender esse processo é fundamental para o design e controle eficientes de braços robóticos em uma variedade de aplicações.</p>
