@@ -1,7 +1,6 @@
 Código em Lazarus
 
 ``unit Unit1;
-
 {$mode objfpc}{$H+}
 
 interface
