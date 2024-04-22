@@ -1,6 +1,6 @@
 Código em Lazarus
 
-``unit Unit1;
+unit Unit1;
 {$mode objfpc}{$H+}
 
 interface
@@ -81,45 +81,45 @@ begin
   Angulos.Free;
 end;
 
-end.``
+end.
 
 Código em Python
-`import math`
+import math
 
-`# Comprimentos dos segmentos (defina os valores adequados para sua aplicação)`
-`L1_LENGTH = 10`
-`L2_LENGTH = 8`
-`L3_LENGTH = 6`
+# Comprimentos dos segmentos (defina os valores adequados para sua aplicação)
+L1_LENGTH = 10
+L2_LENGTH = 8
+L3_LENGTH = 6
 
-`def calcular_angulos(x, y):`
-    `# Calcula o comprimento horizontal (hipotenusa) do primeiro segmento (L1)`
-    `L1 = math.sqrt(x ** 2 + y ** 2)`
+def calcular_angulos(x, y):
+    # Calcula o comprimento horizontal (hipotenusa) do primeiro segmento (L1)
+    L1 = math.sqrt(x ** 2 + y ** 2)
 
-    `# Calcula o ângulo entre L1 e a linha horizontal (em radianos)`
-    `theta1 = math.acos(x / L1)`
+    # Calcula o ângulo entre L1 e a linha horizontal (em radianos)
+    theta1 = math.acos(x / L1)
 
-    `# Calcula o ângulo entre L1 e L2 usando a lei dos cossenos`
-    `theta2 = math.acos((L1 ** 2 + L2_LENGTH ** 2 - L3_LENGTH ** 2) / (2 * L1 * L2_LENGTH))`
+    # Calcula o ângulo entre L1 e L2 usando a lei dos cossenos
+    theta2 = math.acos((L1 ** 2 + L2_LENGTH ** 2 - L3_LENGTH ** 2) / (2 * L1 * L2_LENGTH))
 
-    `# Calcula o ângulo entre L2 e L3 usando a lei dos cossenos`
-    `theta3 = math.acos((L2_LENGTH ** 2 + L3_LENGTH ** 2 - L1 ** 2) / (2 * L2_LENGTH * L3_LENGTH))`
+    # Calcula o ângulo entre L2 e L3 usando a lei dos cossenos
+    theta3 = math.acos((L2_LENGTH ** 2 + L3_LENGTH ** 2 - L1 ** 2) / (2 * L2_LENGTH * L3_LENGTH))
 
-    `# Retorna os ângulos em graus`
-    `return math.degrees(theta1), math.degrees(theta2), math.degrees(theta3)`
+    # Retorna os ângulos em graus
+    return math.degrees(theta1), math.degrees(theta2), math.degrees(theta3)
 
-`def main():`
-    `# Obtém as coordenadas XY do usuário`
-    `x = float(input("Digite a coordenada X: "))`
-    `y = float(input("Digite a coordenada Y: "))`
+def main():
+    # Obtém as coordenadas XY do usuário
+    x = float(input("Digite a coordenada X: "))
+    y = float(input("Digite a coordenada Y: "))
 
-    `# Calcula os ângulos`
-    `angulos = calcular_angulos(x, y)`
+    # Calcula os ângulos
+    angulos = calcular_angulos(x, y)
 
-    `# Exibe os ângulos`
-    `print("Ângulo do primeiro segmento:", angulos[0], "graus")`
-    `print("Ângulo do segundo segmento:", angulos[1], "graus")`
-    `print("Ângulo do terceiro segmento:", angulos[2], "graus")`
+    # Exibe os ângulos
+    print("Ângulo do primeiro segmento:", angulos[0], "graus")
+    print("Ângulo do segundo segmento:", angulos[1], "graus")
+    print("Ângulo do terceiro segmento:", angulos[2], "graus")
 
-`if __name__ == "__main__":`
-    `main()`
+if __name__ == "__main__":
+    main()
 
