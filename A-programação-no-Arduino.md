@@ -46,5 +46,4 @@ void loop() {
 <h3>Integrando com os Conceitos Anteriores</h3>
 <p>Ao utilizar um servo motor com o Arduino Nano em um braço robótico, é importante considerar as características do servo motor, como torque máximo, velocidade de rotação, precisão e resolução, discutidas anteriormente. Além disso, os cálculos de força e torque podem ser aplicados para determinar os requisitos do servo motor para suportar as cargas e movimentar o braço robótico de maneira eficiente, utilizando os princípios da trigonometria.</p>
 
-<h3>Conclusão</h3>
-<p>Neste material didático, exploramos como controlar um servo motor com um Arduino Nano, apresentando o funcionamento básico do servo motor, um exemplo de código para controlá-lo, detalhes sobre a conexão dos pinos, explicando o funcionamento da biblioteca Servo.h e relacionando essa explicação com os conceitos de trigonometria discutidos anteriormente. Compreender esses aspectos é essencial para o design e a operação eficientes de braços robóticos em uma variedade de aplicações.</p>
+
