@@ -11,6 +11,7 @@
     <li><strong>Fio de Terra (GND):</strong> Conecte este fio ao pino GND do Arduino Nano.</li>
     <li><strong>Fio de Sinal:</strong> Conecte este fio a um dos pinos digitais PWM do Arduino Nano, por exemplo, o pino 9.</li>
 </ul>
+<p> O arduino começa a utilizar o pino 3 em diante, ficando o próximo como 4, e assim por diante.</p>
 
 <h3>Exemplo de Código</h3>
 <p>Aqui está um exemplo de código para controlar um servo motor usando um Arduino Nano:</p>
