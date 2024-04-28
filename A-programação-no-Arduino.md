@@ -48,3 +48,19 @@ void loop() {
 <p>Ao utilizar um servo motor com o Arduino Nano em um braço robótico, é importante considerar as características do servo motor, como torque máximo, velocidade de rotação, precisão e resolução, discutidas anteriormente. Além disso, os cálculos de força e torque podem ser aplicados para determinar os requisitos do servo motor para suportar as cargas e movimentar o braço robótico de maneira eficiente, utilizando os princípios da trigonometria.</p>
 
 
+<h3>Conversão de Caractere ASCII para Graus</h3>
+
+<p>Para converter de volta de caractere ASCII para graus:</p>
+
+<p>Basta subtrair o valor ASCII do caractere '0' do valor ASCII do caractere representando a posição do servo. Isso nos dará o valor numérico dos graus.</p>
+
+<p>Por exemplo, se recebemos o caractere ASCII correspondente a 138 (90 graus), fazemos:</p>
+
+<pre>
+138 (caractere ASCII) - '0' (valor ASCII do caractere '0') = 138 - 48 = 90
+</pre>
+
+<p>Então, o valor numérico correspondente ao caractere ASCII 138 é 90 graus.</p>
+
+</body>
+</html>
