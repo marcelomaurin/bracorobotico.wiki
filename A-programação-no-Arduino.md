@@ -47,6 +47,29 @@ void loop() {
 <h3>Integrando com os Conceitos Anteriores</h3>
 <p>Ao utilizar um servo motor com o Arduino Nano em um braço robótico, é importante considerar as características do servo motor, como torque máximo, velocidade de rotação, precisão e resolução, discutidas anteriormente. Além disso, os cálculos de força e torque podem ser aplicados para determinar os requisitos do servo motor para suportar as cargas e movimentar o braço robótico de maneira eficiente, utilizando os princípios da trigonometria.</p>
 <h1>Explicação do Protocolo de Comunicação</h1>
+<h3>Formato do Comando:</h3>
+
+<p>O comando consiste em dois caracteres: o primeiro indica o número do servo e o segundo a posição desejada para o servo.</p>
+
+<ul>
+  <li>O primeiro caractere é o número do servo (0 a 5).</li>
+  <li>O segundo caractere é a posição do servo (0 a 180).</li>
+</ul>
+
+<h3>Requisitos:</h3>
+
+<ul>
+  <li>A linha de comando deve ter pelo menos 2 caracteres.</li>
+  <li>O número do servo deve estar entre 0 e 5.</li>
+  <li>A posição do servo deve estar entre 0 e 180.</li>
+</ul>
+
+<h3>Comandos Suportados:</h3>
+
+<ul>
+  <li>Número do Servo: Representa o índice do servo no array.</li>
+  <li>Posição do Servo: Indica a posição em graus para o servo.</li>
+</ul>
 
 <h2>Conversão de Graus para Caractere ASCII e Vice-Versa</h2>
 
