@@ -46,7 +46,24 @@ void loop() {
 
 <h3>Integrando com os Conceitos Anteriores</h3>
 <p>Ao utilizar um servo motor com o Arduino Nano em um braço robótico, é importante considerar as características do servo motor, como torque máximo, velocidade de rotação, precisão e resolução, discutidas anteriormente. Além disso, os cálculos de força e torque podem ser aplicados para determinar os requisitos do servo motor para suportar as cargas e movimentar o braço robótico de maneira eficiente, utilizando os princípios da trigonometria.</p>
+<h1>Explicação do Protocolo de Comunicação</h1>
 
+<h2>Conversão de Graus para Caractere ASCII e Vice-Versa</h2>
+
+<p>No protocolo de comunicação utilizado, os graus são representados como caracteres ASCII. Isso é feito convertendo o valor numérico dos graus para seu caractere ASCII correspondente, e vice-versa.</p>
+
+<h3>Conversão de Graus para Caractere ASCII</h3>
+
+<p>Para converter graus em caractere ASCII:</p>
+<p>Basta adicionar o valor ASCII do caractere '0' ao valor numérico dos graus. Isso nos dará o caractere ASCII correspondente.</p>
+
+<p>Por exemplo, para 90 graus, que queremos representar como um caractere ASCII, fazemos:</p>
+
+<pre>
+90 (graus) + '0' (valor ASCII do caractere '0') = 90 + 48 = 138
+</pre>
+
+<p>Então, o caractere ASCII correspondente a 90 graus é 138.</p>
 
 <h3>Conversão de Caractere ASCII para Graus</h3>
 
